@@ -15,8 +15,10 @@
 <br/>
 
 # 🚁 DELTA FORCE HACK 2026
+<img width="960" height="569" alt="image" src="https://github.com/user-attachments/assets/361cb138-2022-4016-910b-2fc4aebc081d" />
 
 **Aimbot, Player ESP, vehicle markers, and extraction tools for Windows.**
+<img width="128" height="79" alt="image" src="https://github.com/user-attachments/assets/149288fa-38f7-4c84-b6f1-144d101a9b80" />
 
 Daily updates for Warfare matches and Operations runs.
 
